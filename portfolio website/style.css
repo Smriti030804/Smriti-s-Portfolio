@@ -1,0 +1,485 @@
+/* Color System Tokens Adapted to the Framer Theme Specs Provided */
+:root {
+    --token-bg: #e7e8d3;          /* Framer Theme Pale Sage Warm background */
+    --token-accent: #ffa54d;      /* Tech Warning Amber Orange accent */
+    --token-surface: #fff;        /* Crisp element fill boxes */
+    --token-text-dark: #000;      /* Rigid typography values */
+    --token-border: rgba(0, 0, 0, 0.85);
+    --font-header: 'Pixelify Sans', monospace;
+    --font-tech: 'Chakra Petch', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --framer-transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Base Configuration Framework Aligned to Uploaded DOM Rules */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: var(--token-bg);
+    color: var(--token-text-dark);
+}
+
+body {
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+#main-canvas {
+    padding: 20px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.bounded-container {
+    padding: 6rem 0;
+}
+
+/* Framer Modular Structural Card Token Styling rules */
+.framer-card {
+    background: var(--token-surface);
+    border: 2px solid var(--token-text-dark);
+    border-radius: 0px; /* Monolithic retro structural aesthetic */
+    padding: 2.5rem;
+    position: relative;
+    box-shadow: 6px 6px 0px var(--token-text-dark);
+    transition: var(--framer-transition);
+}
+
+.framer-card:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 10px 10px 0px var(--token-text-dark);
+}
+
+/* Custom Framer Corner Visual Accents */
+.framer-header-card {
+    background: var(--token-surface);
+    border: 2px solid var(--token-text-dark);
+    position: sticky;
+    top: 20px;
+    width: 100%;
+    z-index: 1000;
+    padding: 1.25rem 2rem;
+    box-shadow: 4px 4px 0px var(--token-text-dark);
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand-logo {
+    font-family: var(--font-header);
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--token-text-dark);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-node {
+    font-family: var(--font-tech);
+    text-decoration: none;
+    color: var(--token-text-dark);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: var(--framer-transition);
+}
+
+.nav-node:hover {
+    color: var(--token-accent);
+}
+
+.nav-cta {
+    font-family: var(--font-tech);
+    text-decoration: none;
+    background: var(--token-text-dark);
+    color: var(--token-surface);
+    padding: 0.5rem 1.25rem;
+    font-weight: 700;
+    border: 1px solid var(--token-text-dark);
+    transition: var(--framer-transition);
+}
+
+.nav-cta:hover {
+    background: var(--token-accent);
+    color: var(--token-text-dark);
+}
+
+/* Structural Typographic Rules */
+h1, h2, h3, h4 {
+    color: var(--token-text-dark);
+}
+
+.panel-title {
+    font-family: var(--font-header);
+    font-size: 2rem;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    display: block;
+}
+
+.center-title { text-align: center; }
+
+/* Hero Component Layout Blocks */
+.hero-section {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4rem 0;
+}
+
+.terminal-badge {
+    font-family: var(--font-tech);
+    font-size: 0.9rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.pulse-dot {
+    width: 10px;
+    height: 10px;
+    background-color: var(--token-accent);
+    border-radius: 50%;
+    box-shadow: 0 0 8px var(--token-accent);
+}
+
+.hero-title {
+    font-family: var(--font-tech);
+    font-size: clamp(2.5rem, 6vw, 4.2rem);
+    text-transform: uppercase;
+    line-height: 1.05;
+    margin-bottom: 1.5rem;
+}
+
+.gradient-txt {
+    background: linear-gradient(90deg, var(--token-text-dark), var(--token-accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-desc {
+    font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+    max-width: 650px;
+    margin-bottom: 3rem;
+    line-height: 1.6;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+/* Button UI Components matching layout aesthetics */
+.btn-primary {
+    font-family: var(--font-tech);
+    text-decoration: none;
+    padding: 0.9rem 2rem;
+    background: var(--token-accent);
+    color: var(--token-text-dark);
+    border: 2px solid var(--token-text-dark);
+    font-weight: 700;
+    box-shadow: 4px 4px 0px var(--token-text-dark);
+    transition: var(--framer-transition);
+}
+
+.btn-primary:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 7px 7px 0px var(--token-text-dark);
+    background: var(--token-surface);
+}
+
+.btn-secondary {
+    font-family: var(--font-tech);
+    text-decoration: none;
+    padding: 0.9rem 2rem;
+    background: var(--token-surface);
+    color: var(--token-text-dark);
+    border: 2px solid var(--token-text-dark);
+    font-weight: 700;
+    box-shadow: 4px 4px 0px var(--token-text-dark);
+    transition: var(--framer-transition);
+}
+
+.btn-secondary:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 7px 7px 0px var(--token-text-dark);
+    background: var(--token-text-dark);
+    color: var(--token-surface);
+}
+
+/* About Philosophy Blocks Matrix Grid Layout */
+.framer-panel-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 2.5rem;
+}
+
+.lead-text {
+    font-family: var(--font-tech);
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.body-text {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.badge-matrix {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.tech-badge {
+    font-family: var(--font-tech);
+    background: var(--token-bg);
+    border: 1px solid var(--token-text-dark);
+    padding: 0.4rem 0.85rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: var(--framer-transition);
+}
+
+.tech-badge:hover {
+    background: var(--token-accent);
+}
+
+/* Immersive Horizontal Train Scroll Pinned Component Engine Matrix */
+.timeline-container {
+    position: relative;
+    width: 100%;
+    min-height: 350vh; /* Determines length of vertical scroll engagement window */
+}
+
+.sticky-viewport {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.timeline-intro {
+    padding-bottom: 2rem;
+}
+
+.subtitle {
+    font-family: var(--font-tech);
+    font-size: 0.95rem;
+}
+
+.horizontal-track-axis {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: max-content;
+    padding-left: 5%;
+    will-change: transform;
+}
+
+.railway-line {
+    position: absolute;
+    left: 0;
+    top: 25px;
+    width: 100%;
+    height: 6px;
+    background: var(--token-text-dark);
+    z-index: 1;
+}
+
+/* The Interactive Kinetic Train Vector */
+.train-module {
+    position: absolute;
+    left: 0;
+    top: -12px;
+    width: 50px;
+    height: 30px;
+    background: var(--token-accent);
+    border: 2px solid var(--token-text-dark);
+    z-index: 5;
+    will-change: transform;
+    transition: transform 0.1s linear;
+}
+
+.engine-glow {
+    position: absolute;
+    right: -4px;
+    top: 8px;
+    width: 8px;
+    height: 8px;
+    background: #FFF;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #FFF;
+}
+
+/* Milestone Target Nodes */
+.station-node {
+    position: relative;
+    width: 440px;
+    margin-right: 180px;
+    z-index: 2;
+}
+
+.node-indicator {
+    width: 32px;
+    height: 32px;
+    background: var(--token-surface);
+    border: 2px solid var(--token-text-dark);
+    font-family: var(--font-tech);
+    font-size: 0.85rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    z-index: 4;
+    transition: var(--framer-transition);
+}
+
+.node-indicator.path-active {
+    background: var(--token-accent);
+    transform: scale(1.1);
+}
+
+.station-card {
+    padding: 1.75rem;
+    width: 100%;
+}
+
+.epoch-label {
+    font-family: var(--font-tech);
+    font-size: 0.75rem;
+    color: var(--token-accent);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* Creations / Projects Framework Component Clusters */
+.projects-flex-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 3rem;
+}
+
+.project-card {
+    overflow: hidden;
+}
+
+.card-accent-strip {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: var(--token-accent);
+}
+
+.card-tag {
+    font-family: var(--font-tech);
+    font-size: 0.75rem;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+.stack-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1.5rem 0;
+}
+
+.stack-token {
+    font-family: var(--font-tech);
+    background: var(--token-bg);
+    border: 1px solid var(--token-text-dark);
+    padding: 0.2rem 0.6rem;
+    font-size: 0.8rem;
+}
+
+.repo-link {
+    font-family: var(--font-tech);
+    text-decoration: none;
+    font-weight: 700;
+    color: var(--token-text-dark);
+    font-size: 0.9rem;
+    transition: var(--framer-transition);
+}
+
+.repo-link:hover {
+    color: var(--token-accent);
+}
+
+/* Handshake Connection Container UI Panel Elements */
+.connection-panel {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+.connect-subtext {
+    text-align: center;
+    max-width: 500px;
+    margin: 1rem auto 2.5rem auto;
+}
+
+.btn-cluster-center {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+/* Structural System Footer Components */
+.system-footer {
+    border-top: 2px solid var(--token-text-dark);
+    padding: 2.5rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--font-tech);
+    font-size: 0.85rem;
+}
+
+.philosophy-tag {
+    text-transform: uppercase;
+    color: var(--token-accent);
+}
+
+/* Immersive Responsive Fallbacks protecting UI across constraints */
+@media (max-width: 968px) {
+    .framer-panel-grid { grid-template-columns: 1fr; }
+    
+    /* Safely flatten the horizontal container engine on layout viewports */
+    .timeline-container { min-height: auto; }
+    .sticky-viewport { position: relative; height: auto; overflow: visible; padding: 2rem 0; }
+    .horizontal-track-axis { display: flex; flex-direction: column; width: 100% !important; transform: none !important; padding-left: 0; gap: 2.5rem; }
+    .railway-line, .train-module { display: none; }
+    .station-node { width: 100%; margin-right: 0; }
+    
+    .projects-flex-grid { grid-template-columns: 1fr; }
+    .system-footer { flex-direction: column; gap: 1rem; text-align: center; }
+}
